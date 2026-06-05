@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <style>
+                body {
+                    background-color: black;
+                }
+                div {
+                    text-align: center;
+                }
+                h1 {
+                    text-align: center; 
+                    color: rgb(179, 83, 6);
+                    font-size: 100px;
+                }
+                h2 {
+                    text-align: center; 
+                    color: rgb(255, 255, 255);
+                    font-size: 50px;
+                }
+                input {
+                    text-align: center;
+                    height: 40px;
+                    background-color:rgb(240, 255, 255);
+                    font-size: 20px;
+                    border-radius: 8px;
+                }
+                button {
+                    background-color: #04AA6D; /* Green */
+                    border: none;
+                    color: white;
+                    padding: 15px 32px;
+                    text-align: center;
+                    font-size: 15px;
+                    border-radius: 8px;
+                    cursor: pointer;
+                    transition: width 2s, height 4s, background-color 3s;
+                    
+                }
+                
+            </style>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Parser</title>
+    </head>
+    <body>
+
+        <h1>
+            Parser
+        </h1>
+        <div>
+            <form method="POST">
+                {% csrf_token %}
+                <input type="text" name="url_from_user"
+                    placeholder="input link">
+                <button type="submit">find</button>
+            </form>
+
+            <h2>{{ text }}</h2>
+        </div>
+
+    </body>
+</html>
